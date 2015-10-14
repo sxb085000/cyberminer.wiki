@@ -1,1 +1,1 @@
-# Welcome to User Manual for KWIC System!
+# How to Use KWIC
