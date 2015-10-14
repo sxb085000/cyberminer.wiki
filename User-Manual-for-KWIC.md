@@ -13,5 +13,6 @@ The user needs the following to access the KWIC system:
 1. Browse to http://www.utdallas.edu/~sxb085000/kwic/MasterControl.html and you will see the image as above.
 2. Type in any line to create *Circular Shift* lines and *Alphabetic Shift*, as below.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_input.png)
-3. Click Build button to create index. You will see something as following.
+3. Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png)**Build** button to create index. You will see something as following.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_output.png)
+4. Done! Now you can generate *Alphabetized, Circularly Shifted* indices for your input!
