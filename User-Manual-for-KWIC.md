@@ -22,3 +22,7 @@ The user needs the following to access the KWIC system:
 ## Good! What if I have more than one lines?
 1. To create indices for more than one lines, simply separate lines by a dollar sign('$'). **NOTE: currently, we do NOT consider a period as an end of line. (it might come in the next release, as we see fit)** Refer to the sample screen below (with dollar sign, '$' highlighted).
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_input.png)
+2. Then, again, to create indices, Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png) **Build** button. Then you will see the following:
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_output.png)
+
+Yes, you are now an expert user on KWIC.
