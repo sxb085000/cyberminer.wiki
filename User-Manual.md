@@ -1,1 +1,1 @@
-Initial User Manual
+# Welcome to User Manual for KWIC System!
