@@ -19,3 +19,6 @@ The user needs the following to access the KWIC system:
  * On the right pane on the bottom, you should see *alphabetized* lines. It is simply sorted version of what is on the left pane.
 4. Done! Now you can generate *Alphabetized, Circularly Shifted* indices for your input!
 
+## Good! What if I have more than one lines?
+1. To create indices for more than one lines, simply separate lines by a dollar sign('$'). **NOTE: currently, we do NOT consider a period as an end of line. (it might come in the next release, as we see fit)** Refer to the sample screen below (with dollar sign, '$' highlighted).
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_input.png)
