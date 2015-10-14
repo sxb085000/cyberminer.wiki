@@ -1,6 +1,9 @@
 # How to Use KWIC
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_main.png)
 
+##Introduction
+KWIC is a simple index system that receives input via keyboard and create quick index on the input received.
+
 ## How to Access KWIC
 Simply navigate to <http://www.utdallas.edu/~sxb085000/kwic/MasterControl.html> (or there's a link in our webpage @ <http://utdallas.edu/~sxb085000> and click the link that says **Phase 1 KWIC Program !!**
 
