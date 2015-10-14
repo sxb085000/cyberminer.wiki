@@ -15,7 +15,7 @@ The user needs the following to access the KWIC system:
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_input.png)
 3. Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png) **Build** button to create index. You will see something as following.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_output.png)
-* On the left pane on the bottom, you should be able to see *circularly shifted* lines. (Note that this will not remove any duplicates. So when you type in "aa aa", this pane will show "aa aa" twice.)
-* On the right pane on the bottom, you should see *alphabetized* lines. It is simply sorted version of what is on the left pane.
+    * On the left pane on the bottom, you should be able to see *circularly shifted* lines. (Note that this will not remove any duplicates. So when you type in "aa aa", this pane will show "aa aa" twice.)
+    * On the right pane on the bottom, you should see *alphabetized* lines. It is simply sorted version of what is on the left pane.
 4. Done! Now you can generate *Alphabetized, Circularly Shifted* indices for your input!
 
