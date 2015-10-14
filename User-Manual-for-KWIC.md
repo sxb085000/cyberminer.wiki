@@ -29,3 +29,12 @@ The user needs the following to access the KWIC system:
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_output.png)
 
 Yes, you are now an expert user on KWIC.
+
+## Comment
+* KWIC system is implemented with JavaScript. No file or Database is accessed on the back-end.
+* (Aforementioned,) KWIC system treats **only** dollar sign ('$') as a newline character. Period ('.') or ("\n") are treated as a part of the line.
+* **Terminology**
+ * Character: is any character you can input via U.S. English keyboard. It includes 
+    `[a-zA-Z0-9\`~!@#$%^&*()-_=+[{]}\|'";:/?,.<>]`
+ * Word: means any sequence of *characters* separated by one or more whitespaces. Whitespaces are defined as [\W]
+ * Circularly Shifted Line(s): is(are) created by repeatedly removing the first word and appending the word to the end until it becomes the original line. 
