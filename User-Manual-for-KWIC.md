@@ -34,10 +34,13 @@ Yes, you are now an expert user on KWIC.
 * KWIC system is implemented with JavaScript. No file or Database is accessed on the back-end.
 * (Aforementioned,) KWIC system treats **only** dollar sign ('$') as a newline character. Period ('.') or ("\n") are treated as a part of the line.
 * **Terminology**
- * Character: is any character you can input via U.S. English keyboard. It includes 
+ * *Character*: is any character you can input via U.S. English keyboard. It includes 
 
     `[a-zA-Z0-9~!@#$%^&*()-_=+[{]}\|'";:/?,.<>]`
- * Word: means any sequence of *characters* separated by one or more whitespaces. Whitespaces *do* include tabs. In regex, it is defined as
+ * *Word*: means any sequence of *characters* separated by one or more whitespaces. Whitespaces *do* include tabs. In regex, it is defined as
  
     `[\s\t]`
- * Circularly Shifted Line(s): is(are) created by repeatedly removing the first word and appending the word to the end until it becomes the original line. 
+ * *Circularly Shifted Line(s)*: (Also referred to as *circular shift(s)*) is(are) created by repeatedly removing the first word and appending the word to the end until it becomes the original line. Note that during this process, multiple whitespaces are treated as one white spaces. e.g.
+`hi    hello`
+will create circlular shift as following:
+`hello hi`
