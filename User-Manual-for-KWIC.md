@@ -1,4 +1,5 @@
 Authors: Ronaldo Pinheiro (rxp152830), Seungtack Baek (sxb085000)
+Course: Software Architectural Design (CS 6362), by Professor Lawrence Chung
 # How to Use KWIC
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_main.png)
 
