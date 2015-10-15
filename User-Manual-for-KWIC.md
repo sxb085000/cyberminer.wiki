@@ -49,5 +49,6 @@ hi    hello
 ```
   will create an index of 
 ```
+hi    hello
 hello hi
 ```
