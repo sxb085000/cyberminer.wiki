@@ -13,7 +13,7 @@ The user needs the following to access the KWIC system:
 * The user must have a browser that supports JavaScript (Chrome, Safari, IE and Firefox are tested, but Chrome is recommended. Just because ;)).
 
 ## Quick Start
-###1. Build Indices (for single line)
+###Build Indices (for single line)
 1. Browse to http://www.utdallas.edu/~sxb085000/kwic/MasterControl.html and you will see the image as above.
 2. Type in any line to create *Circular Shift* lines and *Alphabetic Shift*, as below.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_input.png)
@@ -23,7 +23,7 @@ The user needs the following to access the KWIC system:
  * On the right pane on the bottom, you should see *alphabetized* lines. It is simply sorted version of what is on the left pane.
 4. Done! Now you can generate *Alphabetized, Circularly Shifted* indices for your input!
 
-###2. Build Indices (for multiple lines)
+###Build Indices (for multiple lines)
 1. To create indices for more than one lines, simply separate lines by a dollar sign('$'). **NOTE: currently, we do NOT consider a period as an end of line. (it might come in the next release, as we see fit)** Refer to the sample screen below (with dollar sign, '$' highlighted).
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_input.png)
 2. Then, again, to create indices, Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png) **Build** button. Then you will see the following:
