@@ -23,24 +23,29 @@ The user needs the following to access the KWIC system:
 Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_search.png)
 
-* NOTE on search query:
- - Search query can be any sequence of english/numeric characters.
- - AND/OR/NOT search: supported search functions (and their usage) is as following: 
-  - AND (case-sensitive): To search for both words, use AND. 
+<b>AND/OR/NOT Search</b> 
+* AND (case-sensitive): To search for both words, use AND. 
 ```
-e.g.) "software AND architecture" will return {"software architecture", "architecture software design"}, but not {"software", "architecture design"}.
+e.g.) "software AND architecture" 
+returns {"software architecture", "architecture software design"},
+but not {"software", "architecture design"}.
 ```
-  - OR (case-sensitive): To search for any of the words given, use OR. 
-###Configure Noise Words (to be eliminated)
+* OR (case-sensitive): To search for any of the words given, use OR.
+```
+e.g.) "software OR architecture" 
+returns all of {"software architecture", "architecture software design", "software", "architecture design"}.
+```
+* NOT (case-sensitive): To search all string but ones with the Keyword, use NOT.
+```
+e.g.) "NOT(software)" 
+returns only {"architecture design"},
+leaving behind {"software architecture", "architecture software design", "software"}.
+```
 
-
-###Build Indices (for multiple lines)
-1. To create indices for more than one lines, simply separate lines by a dollar sign('$'). **NOTE: currently, we do NOT consider a period as an end of line. (it might come in the next release, as we see fit)** Refer to the sample screen below (with dollar sign, '$' highlighted).
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_input.png)
-2. Then, again, to create indices, Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png) **Build** button. Then you will see the following:
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_output.png)
-
-Yes, you are now an expert user on KWIC.
+###Configure Noise Words
+* (Definition) Noise Words: are the words that is eliminated in creating the indices (thus eliminated from search).
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_settings.png)
+1. First, 
 
 ## Comment
 * KWIC system is implemented with JavaScript. No file or Database is accessed on the back-end.
