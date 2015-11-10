@@ -25,8 +25,12 @@ Star typing search query on the main screen (as shown below) and click "search" 
 
 * NOTE on search query:
  - Search query can be any sequence of english/numeric characters.
- - AND/OR/NOT search: 
-
+ - AND/OR/NOT search: supported search functions (and their usage) is as following: 
+  - AND (case-sensitive): To search for both words, use AND. 
+```
+e.g.) "software AND architecture" will return {"software architecture", "architecture software design"}, but not {"software", "architecture design"}.
+```
+  - OR (case-sensitive): To search for any of the words given, use OR. 
 ###Configure Noise Words (to be eliminated)
 
 
