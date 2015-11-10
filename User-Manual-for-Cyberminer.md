@@ -45,7 +45,10 @@ leaving behind {"software architecture", "architecture software design", "softwa
 ###Configure Noise Words
 * (Definition) Noise Words: are the words that is eliminated in creating the indices (thus eliminated from search).
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_settings.png)
-1. First, 
+1. First, observe that list of noise words are listed under "Filter" panel.
+2. To add any additional noise word, simply type any words into the text area and click "ADD".
+ * NOTE: when noise word contains any whitesapce, it will be treated as multiple words and each word will be added separately.
+3. To delete existing noise words, click on "delete" button next to each words listed.
 
 ## Comment
 * KWIC system is implemented with JavaScript. No file or Database is accessed on the back-end.
