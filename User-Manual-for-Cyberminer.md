@@ -43,6 +43,10 @@ After typing in all indices, click build icon to build index.
 Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below. Also, note that as you type in the keyword, suggestion will be shown below the search box.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/cyberminer_search.png)
 
+When you click "search" button, you will see the result page as the following. Note that you can click on the link to navigate to the found page.
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/cyberminer_result.png)
+
+
 <b>AND/OR/NOT Search</b> 
 * AND (case-sensitive): To search for both words, use AND. 
 ```
