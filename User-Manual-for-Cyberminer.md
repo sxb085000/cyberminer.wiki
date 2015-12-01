@@ -11,7 +11,7 @@ Software Architectural Design (CS 6362), by Professor Lawrence Chung
 Cyberminer uses KWIC to create index on input from keyboard, while provide ability to search for indices created.
 
 ## How to Access Cyberminer
-Currently, only KWIC is available on <http://www.utdallas.edu/~sxb085000/kwic/MasterControl.html>.
+Currently, only KWIC is available on <http://www.utdallas.edu/~sxb085000/kwic/MasterControl.html> (because tomcat server on campus is hard to find...).
 
 ## What's Required
 The user needs the following to access the KWIC system:
@@ -20,7 +20,7 @@ The user needs the following to access the KWIC system:
 
 ## Quick Start
 ###Search for Webpages
-Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below.
+Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below. Also, note that as you type in the keyword, suggestion will be shown below the search box.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_search.png)
 
 <b>AND/OR/NOT Search</b> 
