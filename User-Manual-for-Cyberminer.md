@@ -22,9 +22,6 @@ The user needs the following to access the KWIC system:
 ###Create Index
 Click on the KWIC button, and it will take you to the KWIC page. On the text area, put url and description in the following format.
 
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/kwic_create.png)
-
-
 ```
 {url},{description}
 ```
@@ -35,8 +32,12 @@ word = \w+
 url = http://{word}.{word}.(edu|com|org|net)
 description = {word}( {word})*
 ```
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/kwic_create.png)
 
 After typing in all indices, click build icon to build index.
+
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/kwic_build.png)
+
 
 ###Search for Webpages
 Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below. Also, note that as you type in the keyword, suggestion will be shown below the search box.
