@@ -22,6 +22,9 @@ The user needs the following to access the KWIC system:
 ###Create Index
 Click on the KWIC button, and it will take you to the KWIC page. On the text area, put url and description in the following format.
 
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/kwic_create.png)
+
+
 ```
 {url},{description}
 ```
