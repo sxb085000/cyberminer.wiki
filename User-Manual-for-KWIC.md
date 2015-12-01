@@ -5,7 +5,7 @@
 ##Course
 Software Architectural Design (CS 6362), by Professor Lawrence Chung
 # How to Use KWIC
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_main.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic/kwic_main.png)
 
 ##Introduction
 KWIC is a simple index system that receives input via keyboard and create quick index on the input received.
@@ -22,18 +22,18 @@ The user needs the following to access the KWIC system:
 ###Build Indices (for single line)
 1. Browse to http://www.utdallas.edu/~sxb085000/kwic/MasterControl.html and you will see the image as above.
 2. Type in any line to create *Circular Shift* lines and *Alphabetic Shift*, as below.
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_input.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic/kwic_one_line_input.png)
 3. Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png) **Build** button to create index. You will see something as following.
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_one_line_output.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic/kwic_one_line_output.png)
  * On the left pane on the bottom, you should be able to see *circularly shifted* lines. (Note that this will not remove any duplicates. So when you type in "aa aa", this pane will show "aa aa" twice.)
  * On the right pane on the bottom, you should see *alphabetized* lines. It is simply sorted version of what is on the left pane.
 4. Done! Now you can generate *Alphabetized, Circularly Shifted* indices for your input!
 
 ###Build Indices (for multiple lines)
 1. To create indices for more than one lines, simply separate lines by a dollar sign('$'). **NOTE: currently, we do NOT consider a period as an end of line. (it might come in the next release, as we see fit)** Refer to the sample screen below (with dollar sign, '$' highlighted).
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_input.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic/kwic_multi_line_input.png)
 2. Then, again, to create indices, Click ![](https://github.com/sxb085000/cyberminer/blob/develop/ui.cyberminer/WebContent/stylesheets/images/index-icon.png) **Build** button. Then you will see the following:
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic_multi_line_output.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/kwic/kwic_multi_line_output.png)
 
 Yes, you are now an expert user on KWIC.
 
