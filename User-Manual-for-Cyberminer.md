@@ -5,7 +5,7 @@
 ##Course
 Software Architectural Design (CS 6362), by Professor Lawrence Chung
 # How to Use Cyberminer
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_main.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/cyberminer/cyberminer_main.png)
 
 ##Introduction
 Cyberminer uses KWIC to create index on input from keyboard, while provide ability to search for indices created.
@@ -37,7 +37,7 @@ After typing in all indices, click build icon to build index.
 
 ###Search for Webpages
 Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below. Also, note that as you type in the keyword, suggestion will be shown below the search box.
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_search.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock/mock_cyberminer_search.png)
 
 <b>AND/OR/NOT Search</b> 
 * AND (case-sensitive): To search for both words, use AND. 
@@ -60,7 +60,7 @@ leaving behind {"software architecture", "architecture software design", "softwa
 
 ###Configure Noise Words
 * (Definition) Noise Words: are the words that is eliminated in creating the indices (thus eliminated from search).
-![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_settings.png)
+![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock/mock_cyberminer_settings.png)
 1. First, observe that list of noise words are listed under "Filter" panel.
 2. To add any additional noise word, simply type any words into the text area and click "ADD".
  * NOTE: when noise word contains any whitesapce, it will be treated as multiple words and each word will be added separately.
