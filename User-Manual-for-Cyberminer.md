@@ -33,6 +33,8 @@ url = http://{word}.{word}.(edu|com|org|net)
 description = {word}( {word})*
 ```
 
+After typing in all indices, click build icon to build index.
+
 ###Search for Webpages
 Star typing search query on the main screen (as shown below) and click "search" button. Then the search result will be shown as below. Also, note that as you type in the keyword, suggestion will be shown below the search box.
 ![](https://github.com/sxb085000/cyberminer/blob/develop/screenshots/mock_cyberminer_search.png)
