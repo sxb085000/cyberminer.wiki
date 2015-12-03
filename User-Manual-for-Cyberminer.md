@@ -23,7 +23,7 @@ The user needs the following to access the KWIC system:
 Click on the KWIC button, and it will take you to the KWIC page. On the text area, put url and description in the following format.
 
 ```
-{url},{description}
+{url}|{description}
 ```
 where 
 
